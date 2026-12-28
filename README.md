@@ -3,6 +3,8 @@
 Generate TypeScript types, Zod schemas and t3-env config from `.env.example`, and fail CI when an
 environment drifts from it.
 
+![A .env.example file, the TypeScript types generated from it, and the check command listing four problems in a .env file](.github/assets/demo.png)
+
 > If this project helps your team prevent config drift, consider starring the repository.
 
 [![npm version](https://img.shields.io/npm/v/dotenv-codegen)](https://www.npmjs.com/package/dotenv-codegen)
@@ -107,17 +109,6 @@ npx dotenv-codegen check --env .env --contract env.contract.mjs --json --output-
 - CI status is public in [`ci.yml`](https://github.com/xabierlameiro/dotenv-codegen/actions/workflows/ci.yml)
 - Security disclosure process in [`SECURITY.md`](SECURITY.md)
 - Contribution workflow in [`CONTRIBUTING.md`](CONTRIBUTING.md)
-
-## KPI tracking (stars growth)
-
-Track these weekly and ship one improvement action per metric trend.
-
-| Metric                                           | Why it matters                                                    | Target direction                          | Collection source/tool                                             |
-| ------------------------------------------------ | ----------------------------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------ |
-| Repo unique visitors                             | Shows top-of-funnel visibility from posts, shares, and docs links | Increase week over week                   | GitHub Insights → Traffic                                          |
-| Star conversion rate (`stars ÷ unique visitors`) | Shows if your README/value proposition turns visits into stars    | Increase (aim 2–5% as an early benchmark) | GitHub Insights traffic + stars count (manual calc or spreadsheet) |
-| Organic docs clicks                              | Shows SEO reach for problem-intent queries                        | Increase month over month                 | Google Search Console (queries/pages)                              |
-| Core Web Vitals pass rate (LCP/INP/CLS)          | Better performance improves retention and search ranking          | Increase pass rate; decrease LCP/INP/CLS  | Search Console CWV + Lighthouse CI/PageSpeed Insights              |
 
 ## Contributing
 

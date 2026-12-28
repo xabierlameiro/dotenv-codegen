@@ -2,6 +2,8 @@
 
 > Stop using `process.env` wrong.
 
+![A .env.example file, the TypeScript types generated from it, and the check command listing four problems in a .env file](https://raw.githubusercontent.com/xabierlameiro/dotenv-codegen/main/.github/assets/demo.png)
+
 [![npm version](https://img.shields.io/npm/v/dotenv-codegen)](https://www.npmjs.com/package/dotenv-codegen)
 [![npm downloads](https://img.shields.io/npm/dm/dotenv-codegen)](https://www.npmjs.com/package/dotenv-codegen)
 

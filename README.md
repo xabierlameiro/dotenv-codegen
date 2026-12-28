@@ -3,7 +3,7 @@
 Generate TypeScript types, Zod schemas and t3-env config from `.env.example`, and fail CI when an
 environment drifts from it.
 
-![A .env.example file, the TypeScript types generated from it, and the check command listing four problems in a .env file](.github/assets/demo.png)
+![A .env.example file, the TypeScript types generated from it, and the check command listing four problems in a .env file](docs/demo.png)
 
 > If this project helps your team prevent config drift, consider starring the repository.
 
